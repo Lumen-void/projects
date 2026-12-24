@@ -20,6 +20,7 @@ These public demos are hosted static representations and do not establish produc
 
 | Project | Description | Explore |
 | --- | --- | --- |
+| **TaskFlow Demo** | Independent local-only PHP and JavaScript dashboard with task management, completion metrics and tested JSON persistence; synthetic data only | [Source and quick start](https://github.com/deepshadeX/taskflow-demo) |
 | **Performance Calculator** | PHP/JavaScript task assignment, spreadsheet import and performance reporting application | [Source and local setup](https://github.com/Lumen-void/performance-calculator) |
 
 ## Commercial website contributions
