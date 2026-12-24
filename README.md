@@ -2,7 +2,7 @@
 
 **Full-Stack Developer · Backend Systems · Business Automation**
 
-[Developer profile](https://github.com/deepshadeX) · [LinkedIn](https://www.linkedin.com/in/deepanshu-jain-a30518253/)
+[Live LumenVoid website](https://lumenvoid.freedev.app/) · [Developer profile](https://github.com/deepshadeX) · [LinkedIn](https://www.linkedin.com/in/deepanshu-jain-a30518253/)
 
 A curated index of public web projects, application prototypes and technical showcases. Each entry identifies what you can inspect and distinguishes a live static demo from a commercial website reference or a code repository.
 
@@ -39,7 +39,7 @@ The Garden Store website reference presently redirects to a Green Ananda page. C
 
 - **Workforce Task App:** Android role-based task assignments, tracking and media verification.
 - **GitAutomate:** Browser extension for content preparation and scheduling workflows.
-- **LumenVoid:** Personal portfolio and digital product showcase; public hosting is in progress.
+- **LumenVoid:** [Live studio website and project showcase](https://lumenvoid.freedev.app/).
 
 ## Technical focus
 
